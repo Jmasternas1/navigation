@@ -1,0 +1,18 @@
+transforms:
+- header:
+    stamp:
+      sec: 418
+      nanosec: 132000000
+    frame_id: gimbal_yaw
+  child_frame_id: gimbal_yaw_fake
+  transform:
+    translation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: 4.341471748981414e-06
+      w: 0.9999999999905758
+---

@@ -1,0 +1,258 @@
+transforms:
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: armor_support_frame_0
+  child_frame_id: armor_0
+  transform:
+    translation:
+      x: 0.075
+      y: 0.0
+      z: -0.071
+    rotation:
+      x: 0.0
+      y: -0.13062563953108347
+      z: 0.0
+      w: 0.9914317638128686
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: armor_support_frame_1
+  child_frame_id: armor_1
+  transform:
+    translation:
+      x: 0.075
+      y: 0.0
+      z: -0.071
+    rotation:
+      x: 0.0
+      y: -0.13062563953108347
+      z: 0.0
+      w: 0.9914317638128686
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: armor_support_frame_2
+  child_frame_id: armor_2
+  transform:
+    translation:
+      x: 0.075
+      y: 0.0
+      z: -0.071
+    rotation:
+      x: 0.0
+      y: -0.13062563953108347
+      z: 0.0
+      w: 0.9914317638128686
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: armor_support_frame_3
+  child_frame_id: armor_3
+  transform:
+    translation:
+      x: 0.075
+      y: 0.0
+      z: -0.071
+    rotation:
+      x: 0.0
+      y: -0.13062563953108347
+      z: 0.0
+      w: 0.9914317638128686
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: chassis
+  child_frame_id: armor_support_frame_0
+  transform:
+    translation:
+      x: 0.197
+      y: 0.0
+      z: 0.061
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: chassis
+  child_frame_id: armor_support_frame_1
+  transform:
+    translation:
+      x: 0.0
+      y: 0.116
+      z: 0.061
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: 0.7071080798594737
+      w: 0.7071054825112364
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: chassis
+  child_frame_id: armor_support_frame_2
+  transform:
+    translation:
+      x: -0.197
+      y: 0.0
+      z: 0.061
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: 0.9999996829318346
+      w: 0.0007963267107332633
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: chassis
+  child_frame_id: armor_support_frame_3
+  transform:
+    translation:
+      x: 0.0
+      y: -0.116
+      z: 0.061
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: -0.7071080798594737
+      w: 0.7071054825112364
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: base_footprint
+  child_frame_id: chassis
+  transform:
+    translation:
+      x: 0.0
+      y: 0.0
+      z: 0.076
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: gimbal_pitch
+  child_frame_id: front_industrial_camera
+  transform:
+    translation:
+      x: 0.1
+      y: 0.0
+      z: 0.045
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: front_industrial_camera
+  child_frame_id: front_industrial_camera_optical_frame
+  transform:
+    translation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    rotation:
+      x: 0.5
+      y: -0.4999999999999999
+      z: 0.5
+      w: -0.5000000000000001
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: chassis
+  child_frame_id: front_mid360
+  transform:
+    translation:
+      x: 0.16
+      y: 0.0
+      z: 0.18
+    rotation:
+      x: 0.18301270189221933
+      y: 0.1830127018922193
+      z: 0.6830127018922193
+      w: 0.6830127018922194
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: chassis
+  child_frame_id: front_rplidar_a2
+  transform:
+    translation:
+      x: 0.155
+      y: 0.0
+      z: 0.1
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: gimbal_yaw_odom
+  child_frame_id: gimbal_pitch_odom
+  transform:
+    translation:
+      x: 0.0
+      y: 0.0
+      z: 0.16
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: chassis
+  child_frame_id: light_indicator
+  transform:
+    translation:
+      x: -0.207
+      y: 0.0
+      z: 0.1
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+- header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: gimbal_pitch
+  child_frame_id: speed_monitor
+  transform:
+    translation:
+      x: 0.07
+      y: 0.0
+      z: 0.0
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+---
